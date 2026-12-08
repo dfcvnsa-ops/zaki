@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="dzGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#006233" />
+      <stop offset="100%" stop-color="#00381d" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+  <!-- Background with squircle / Android adaptive shape -->
+  <rect width="512" height="512" rx="112" fill="url(#dzGrad)" />
+  
+  <!-- Subtle decorative rings -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" />
+  <circle cx="256" cy="256" r="220" fill="none" stroke="rgba(245,158,11,0.15)" stroke-width="2" stroke-dasharray="12 8" />
+
+  <!-- Central Card & Bank Pillar Symbol -->
+  <g filter="url(#shadow)">
+    <!-- Bank Building Base -->
+    <path d="M140 240 L256 160 L372 240 L350 240 L350 340 L162 340 L162 240 Z" fill="#FFFFFF" fill-opacity="0.95" />
+    <!-- Pillars -->
+    <rect x="180" y="240" width="24" height="90" rx="4" fill="#006233" />
+    <rect x="244" y="240" width="24" height="90" rx="4" fill="#006233" />
+    <rect x="308" y="240" width="24" height="90" rx="4" fill="#006233" />
+    <!-- Pediment details -->
+    <polygon points="256,180 170,235 342,235" fill="url(#goldGrad)" />
+    <!-- Coin / Dinar Emblem -->
+    <circle cx="256" cy="220" r="16" fill="#FFFFFF" />
+    <circle cx="256" cy="220" r="12" fill="#D97706" />
+    
+    <!-- Base line -->
+    <rect x="140" y="340" width="232" height="18" rx="4" fill="url(#goldGrad)" />
+    <rect x="125" y="358" width="262" height="12" rx="3" fill="#E2E8F0" />
+  </g>
+
+  <!-- Algerian Crescent & Star touch (Gold) -->
+  <g transform="translate(370, 110) scale(0.65)">
+    <path d="M40 0 A40 40 0 1 0 74 65 A32 32 0 1 1 40 0 Z" fill="#F59E0B" />
+    <polygon points="46,28 50,40 62,40 52,48 56,60 46,52 36,60 40,48 30,40 42,40" fill="#EF4444" />
+  </g>
+
+  <!-- DZD Badge at bottom -->
+  <g transform="translate(196, 395)">
+    <rect width="120" height="36" rx="18" fill="url(#goldGrad)" filter="url(#shadow)" />
+    <text x="60" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">DZD • د.ج</text>
+  </g>
+</svg>

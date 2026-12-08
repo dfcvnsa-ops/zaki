@@ -1,0 +1,6 @@
+{
+  "name": "DzPrêt - Prêts Bancaires Algérie",
+  "description": "Application Android de gestion, simulation et suivi des crédits bancaires en Algérie (Dinar Algérien DZD, banques algériennes, tableau d'amortissement, finance islamique et ratio d'endettement).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
